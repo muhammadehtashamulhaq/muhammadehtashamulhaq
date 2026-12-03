@@ -87,7 +87,7 @@ data class Developer(
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white" />
   <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black" />
 </p>
@@ -147,7 +147,7 @@ data class Developer(
   <a href="https://muhammadehtashamulhaq.github.io"><img src="https://img.shields.io/badge/Portfolio-Visit-3DDC84?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/ehtasham-ul-haq-38151426b"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://www.upwork.com/freelancers/~01583f6269a440d6bb"><img src="https://img.shields.io/badge/Upwork-Hire%20me-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" /></a>
-  <a href="https://ehtasham-portfolio.netlify.app"><img src="https://img.shields.io/badge/Netlify-Portfolio-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" /></a>
+  <a href="https://muhammadehtashamulhaq.github.io/assets/Ehtasham-ul-Haq-CV.pdf"><img src="https://img.shields.io/badge/Download-CV-7F52FF?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" /></a>
 </p>
 
 💼 Open to Android, Compose Multiplatform and web projects — remote or freelance.
