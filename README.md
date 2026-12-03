@@ -1,6 +1,6 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3DDC84,100:7F52FF&height=200&section=header&text=M%20Ehtasham%20ul%20Haq&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Android%20Developer%20%7C%20Jetpack%20Compose%20%26%20CMP%20%7C%20Web%20Developer&descAlignY=58&descSize=17" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3DDC84,100:7F52FF&height=200&section=header&text=M%20Ehtasham%20ul%20Haq&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Android%20and%20Web%20Developer&descAlignY=58&descSize=18" alt="header" />
 </p>
 
 <p align="center">
@@ -112,20 +112,17 @@ data class Developer(
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=muhammadehtashamulhaq&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadehtashamulhaq&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top languages" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=muhammadehtashamulhaq&theme=tokyonight" alt="profile details" />
+</p>
+
+<p align="center">
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=muhammadehtashamulhaq&theme=tokyonight" alt="stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=muhammadehtashamulhaq&theme=tokyonight" alt="languages" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=muhammadehtashamulhaq&theme=tokyonight" alt="commit languages" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=muhammadehtashamulhaq&theme=tokyonight&hide_border=true" alt="streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=muhammadehtashamulhaq&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1" alt="trophies" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=muhammadehtashamulhaq&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" />
 </p>
 
 ---
