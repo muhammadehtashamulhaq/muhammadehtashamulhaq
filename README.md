@@ -88,6 +88,8 @@ data class Developer(
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" />
+  <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black" />
 </p>
 
 ---
@@ -98,14 +100,14 @@ data class Developer(
 |---|---|---|
 | 🎨 **AI Art Creator + AI Agent** | Turns text prompts and photos into artwork. An in-app AI agent rewrites requests into optimized prompts and chains generate → remix → enhance steps. | Compose · Retrofit · Flow · Room · Koin |
 | 🗂️ [**Data Recovery**](https://play.google.com/store/apps/details?id=photorecovery.datarecovery.allrecovery) | Restores deleted photos, videos, audio and documents — reached **millions of downloads**. | Optimized storage scanning · large-scale file processing |
-| 📺 **Screen Casting & Mirroring** | Casts photos, videos and audio to all major Smart TV brands, full-screen mirroring and IPTV with 5,000+ live channels. | Web services · media streaming |
+| 📺 [**Screen Casting & Mirroring**](https://play.google.com/store/apps/details?id=pak.tax.calculator&hl=en) | **1M+ downloads.** Casts photos, videos and audio to all major Smart TV brands, full-screen mirroring and IPTV with 5,000+ live channels. | Web services · media streaming |
 | 🌀 [**Time Warp Scan**](https://play.google.com/store/apps/details?id=com.app.timewarpscan.warpslider.facewarp) | Real-time Time Warp Scan camera effects with face detection. | CameraX · image rendering · face detection |
 | 📄 [**Document Translator & PDF Converter**](https://play.google.com/store/apps/details?id=com.app.pdfconverter.compresspdf.mergepdffiles.fillandsign.pdfsigner.docusign) | Translates documents and converts between PDF, DOCX, TXT and images. | Cloud translation APIs · document processing |
 | 🎵 [**Music Player**](https://play.google.com/store/apps/details?id=com.musicplayer.offlinemusic) | Playlists, favorites, background playback, mini-player and media notifications. | MediaStore · Room · Media3 |
 | ▶️ **Video Player** | Multi-format playback, subtitles, background play and gesture controls. | ExoPlayer · MVVM |
-| ✉️ **Letterhead Maker** | Editable letterhead templates with logos, fonts, signatures and PDF export. | Template engine · PDF export · cloud assets |
+| ✉️ [**Letterhead & Logo Maker**](https://play.google.com/store/apps/details?id=com.ss.logo.creator.esports.gaming.logo.maker.app) | Editable letterhead templates with logos, fonts, signatures and PDF export. | Template engine · PDF export · cloud assets |
 
-🌐 **Portfolio:** [muhammadehtashamulhaq.github.io](https://muhammadehtashamulhaq.github.io)
+🧊 **3D Portfolio (Three.js + GSAP):** [muhammadehtashamulhaq.github.io](https://muhammadehtashamulhaq.github.io)
 
 ---
 
